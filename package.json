@@ -40,7 +40,7 @@
   },
   "devDependencies": {
     "@bpmn-io/variable-resolver": "^1.4.0",
-    "@rollup/plugin-commonjs": "^29.0.0",
+    "@rollup/plugin-commonjs": "^29.0.3",
     "@rollup/plugin-json": "^6.1.0",
     "@testing-library/preact": "^3.2.6",
     "babel-loader": "^10.1.1",
@@ -64,7 +64,7 @@
     "mocha": "^11.7.5",
     "mocha-test-container-support": "^0.2.0",
     "npm-run-all2": "^8.0.4",
-    "rollup": "^4.57.1",
+    "rollup": "^4.69.0",
     "webpack": "^5.113.0",
     "zeebe-bpmn-moddle": "^1.12.0"
   },
