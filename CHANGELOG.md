@@ -6,6 +6,8 @@ All notable changes to [@bpmn-io/form-variable-provider](https://github.com/bpmn
 
 ___Note:__ Yet to be released changes appear here._
 
+## 1.4.1
+
 * `FIX`: allow import without DOM, e.g. in a Web Worker
 * `DEPS`: depend on `@bpmn-io/form-js-viewer` instead of `@bpmn-io/form-js`
 
