@@ -29,6 +29,8 @@ import ZeebeModdle from 'zeebe-bpmn-moddle/resources/zeebe';
 
 import ExampleModule from 'lib/';
 
+import diagramXml from 'test/fixtures/simple.bpmn';
+
 const singleStart = window.__env__ && window.__env__.SINGLE_START;
 
 insertCoreStyles();
@@ -110,7 +112,6 @@ describe('<Example>', function() {
   (singleStart ? it.only : it)('should import simple process', async function() {
 
     // given
-    const diagramXml = require('test/fixtures/simple.bpmn').default;
 
     // when
     const result = await createModeler(
